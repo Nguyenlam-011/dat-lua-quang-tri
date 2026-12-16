@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Đất lửa Quảng Trị — Triển lãm di tích tỉnh Quảng Trị</title>
   <meta name="description" content="Triển lãm số về hệ thống di tích lịch sử kháng chiến tỉnh Quảng Trị (sau sáp nhập Quảng Bình và Quảng Trị), biên soạn từ tài liệu Giáo dục địa phương.">
-  <meta name="theme-color" content="#b42318">
+  <meta name="theme-color" content="#17100e">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%238d2424' width='32' height='32'/%3E%3Crect fill='%23c6ae80' x='14' y='4' width='4' height='24'/%3E%3C/svg%3E">
   <style>
 @import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&display=swap");
@@ -1546,6 +1547,73 @@ dialog#lightbox .dialog-close {
   cursor: pointer;
 }
 
+
+/* ═══ NÂNG CẤP GIAO DIỆN: đêm lửa · cờ đỏ · sao vàng ═══ */
+:root{--ink:#1b1512;--ink-soft:#463a34;--muted:#6b5d55;--paper:#edece7;--paper-2:#e2e0d8;--paper-3:#fff;
+--red:#c8202b;--red-deep:#8f1219;--red-soft:#fbe9e9;--gold:#a87400;--gold-2:#f5b800;--gold-soft:#fff6d9;
+--blue:#c8202b;--blue-soft:#fff;--night:#17100e;--night-2:#2a1914;--ember:#ff6a2b;
+--serif:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--radius:6px;--radius-sm:4px}
+body{background:var(--paper);font-size:1.04rem}
+h1,h2,h3,.brand strong{letter-spacing:.005em}
+.topbar,.topbar.is-stuck{background:rgba(23,16,14,.94);border-bottom:2px solid var(--red);box-shadow:none;color:#fff}
+.brand strong{color:#fff;font-size:1.3rem;font-weight:700}.brand small{color:var(--gold-2)}
+.brand-mark{border-radius:4px;background:var(--red);box-shadow:none}
+.brand-mark::after{content:"";position:absolute;inset:.42rem;background:var(--gold-2);
+clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.nav a{color:#e9ddd5}.nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.nav a[aria-current="true"]{background:var(--red);color:#fff}
+.progress span{background:linear-gradient(90deg,var(--red),var(--gold-2))}
+@media(max-width:900px){.nav{background:var(--night)}}
+.hero{padding:4.2rem 0 2.4rem;color:#fff;background:radial-gradient(ellipse 70% 60% at 12% 105%,rgba(255,106,43,.55),transparent 62%),
+radial-gradient(ellipse 50% 45% at 88% 0,rgba(200,32,43,.4),transparent 60%),linear-gradient(180deg,#120b09,var(--night-2));
+background-size:140% 140%,100% 100%,100% 100%;animation:flicker 9s ease-in-out infinite alternate}
+@keyframes flicker{from{background-position:0 0,0 0,0 0}to{background-position:18% 6%,0 0,0 0}}
+.hero::before{background:none}
+.hero::after{content:"";position:absolute;right:-6rem;top:-5rem;width:26rem;height:26rem;background:rgba(245,184,0,.07);
+clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);pointer-events:none}
+.eyebrow{color:var(--gold-2);background:rgba(245,184,0,.1);border:1px solid rgba(245,184,0,.35);border-radius:3px;text-transform:none;letter-spacing:.02em}
+.hero h1{color:#fff;font-size:clamp(4rem,11vw,8.2rem);line-height:.92;font-weight:800;text-shadow:0 0 42px rgba(255,106,43,.35)}
+.hero h1 em{font-style:normal;color:#fff;font-weight:800;-webkit-text-stroke:0}
+.lede{color:#eadfd6;font-size:1.12rem}
+.btn{border-radius:4px}.btn-solid{background:var(--red);box-shadow:0 10px 28px rgba(200,32,43,.45)}
+.btn-solid:hover{background:#e02a36;color:#fff;transform:translateY(-2px)}
+.btn-ghost{color:#fff;border-color:rgba(255,255,255,.45);background:transparent}.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.frame{background:#000;border:1px solid rgba(245,184,0,.5);box-shadow:0 0 0 6px rgba(200,32,43,.25),0 30px 60px rgba(0,0,0,.5)}
+.frame figcaption{color:#eadfd6}
+.ticket{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);box-shadow:none;backdrop-filter:blur(6px)}
+.ticket strong{color:var(--gold-2);font-size:2.3rem}.ticket span{color:#d9cbc1}
+.room-no{color:var(--red);text-transform:none;font-size:.9rem;letter-spacing:.03em;padding-left:.7rem;border-left:4px solid var(--gold-2)}
+.section-head h2,.chapter h2{font-size:clamp(2.4rem,5vw,3.6rem);font-weight:800;line-height:1}
+.chapter{border-top:0;margin-top:2.5rem}
+.index-pills a{background:var(--night);color:#fff;border:0;border-bottom:3px solid var(--red);border-radius:3px}
+.index-pills a:hover{background:var(--red);transform:translateY(-3px);box-shadow:0 12px 24px rgba(200,32,43,.3)}
+.index-pills a small{color:var(--gold-2)}
+.drop::first-letter{color:var(--red)}
+.exhibit{border-top:1px solid rgba(23,16,14,.14)}
+.label h3{font-size:clamp(2rem,4vw,2.9rem);font-weight:800;line-height:1.02;color:var(--ink)}
+.kicker{display:inline-block;padding:.2rem .6rem;background:var(--red);color:#fff;border-radius:3px;font-weight:600;font-size:.8rem}
+.facts{background:#fff;border:0;border-left:4px solid var(--gold-2);border-radius:0;box-shadow:0 8px 24px rgba(23,16,14,.07)}
+.facts dt{color:var(--red);font-weight:700}
+.plate{background:radial-gradient(circle at 20% 90%,rgba(255,106,43,.5),transparent 55%),linear-gradient(155deg,#3a1b14,#17100e);border-radius:var(--radius)}
+.plate-figure{color:var(--gold-2);font-size:clamp(4rem,9vw,6.5rem)}
+/* Câu hỏi ôn tập */
+.quiz,.room-night .quiz{counter-reset:q;margin-top:1.6rem;padding:1.3rem 1.3rem 1.1rem;background:var(--night);color:#fff;border:0;border-top:4px solid var(--red);border-radius:var(--radius);box-shadow:0 18px 40px rgba(23,16,14,.28)}
+.quiz h4,.room-night .quiz h4{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;color:var(--gold-2);font-size:1.25rem;letter-spacing:.01em;text-transform:none;font-family:var(--serif)}
+.quiz h4::before{content:"★";color:var(--gold-2)}
+.quiz-count{margin-left:auto;font:600 .78rem var(--sans);color:#fff;background:rgba(255,255,255,.12);padding:.2rem .6rem;border-radius:99px}
+.quiz ol{list-style:none;padding:0;margin:0}
+.quiz li,.room-night .quiz li{counter-increment:q;position:relative;margin:0;padding:.8rem .6rem .8rem 3rem;color:#f1e8e1;font-size:.96rem;line-height:1.55;cursor:pointer;border-radius:4px;border-top:1px solid rgba(255,255,255,.1);transition:background .15s}
+.quiz li+li{margin-top:0;padding-top:.8rem}
+.quiz li:hover{background:rgba(255,255,255,.07)}
+.quiz li::before{content:counter(q);position:absolute;left:.4rem;top:.75rem;width:1.9rem;height:1.9rem;display:grid;place-items:center;border-radius:50%;background:var(--red);color:#fff;font:700 .9rem var(--sans)}
+.quiz li.is-new::after{content:"Mới";margin-left:.5rem;padding:.05rem .4rem;font-size:.68rem;font-weight:700;color:#17100e;background:var(--gold-2);border-radius:3px;vertical-align:middle}
+.quiz li.is-done{color:#a99b92;text-decoration:line-through;text-decoration-color:rgba(245,184,0,.6)}
+.quiz li.is-done::before{content:"✓";background:var(--gold-2);color:#17100e}
+.quiz li:focus-visible{outline:2px solid var(--gold-2);outline-offset:-2px}
+.room-night{background:linear-gradient(180deg,#120b09,#2a1914)}
+.quote-band{background:var(--red)}
+.colophon{background:var(--night)}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}}
 </style>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
@@ -1757,6 +1825,13 @@ dialog#lightbox .dialog-close {
                 <li>Vai trò của lực lượng tự vệ Chiến khu Trung Thuần trong thắng lợi của cuộc Tổng khởi nghĩa giành chính quyền tháng 8/1945 tại Quảng Trạch?</li>
                 <li>Nêu các sự kiện quân sự lớn gắn liền với tên tuổi của Đại tướng Võ Nguyên Giáp và Thượng tướng Hoàng Văn Thái tại Chiến khu Trung Thuần năm 1971.</li>
                 <li>Ý nghĩa của hai cây ngô đồng cổ thụ do Trung tướng Đồng Sỹ Nguyên trồng tại Chiến khu Trung Thuần năm 1991 là gì?</li>
+              
+                <li class="is-new">Thung lũng Trung Thuần có hình dạng và diện tích ra sao? Đỉnh núi nào bao bọc chiến khu?</li>
+                <li class="is-new">Khe nào được Đồng chí Đồng Sỹ Nguyên cùng các cán bộ tiền khởi nghĩa chọn làm trung tâm chiến khu?</li>
+                <li class="is-new">Lực lượng tự vệ vũ trang đầu tiên của chiến khu gồm bao nhiêu chiến sĩ? Sáng 23/8/1945, họ tiến về đâu để làm gì?</li>
+                <li class="is-new">Trong 9 năm kháng chiến chống Pháp, giặc Pháp có chiếm được Chiến khu Trung Thuần không? Điều đó có ý nghĩa gì với cán bộ cách mạng?</li>
+                <li class="is-new">Hội nghị bất thường tháng 3/1945 do cơ quan nào triệu tập và đã quyết định điều gì?</li>
+                <li class="is-new">Chiến khu Trung Thuần được xếp hạng cấp nào, vào năm nào? Vì sao nơi đây được gọi là “nôi tiền khởi nghĩa” của tỉnh Quảng Bình (nay là Quảng Trị)?</li>
               </ol>
             </div>
           </div>
@@ -1795,6 +1870,13 @@ dialog#lightbox .dialog-close {
                 <li>Chiến thắng trận đầu của Hải quân Nhân dân Việt Nam tại Bến phà Gianh diễn ra vào ngày tháng năm nào và có ý nghĩa ra sao?</li>
                 <li>Những hạng mục kiến trúc tâm linh và trưng bày chính tại Di tích Bến phà Gianh II sau khi được trùng tu tôn tạo gồm những gì?</li>
                 <li>Phân tích vai trò lịch sử của dòng sông Gianh qua hai giai đoạn: thời kỳ phân tranh Trịnh – Nguyễn và thời kỳ kháng chiến chống Mỹ.</li>
+              
+                <li class="is-new">Bến phà số 1 và bến phà số 2 trên sông Gianh được xây dựng vào năm nào? Bến phà số 1 do chính quyền nào xây?</li>
+                <li class="is-new">Chiến dịch “Mũi tên xuyên” của Mỹ diễn ra sau sự kiện nào và nhằm đánh phá những mục tiêu nào?</li>
+                <li class="is-new">Từ năm 1965 đến cuối năm 1972, Mỹ đánh phá phà Gianh bao nhiêu trận? Bình quân mỗi mét vuông mặt nước chịu bao nhiêu bom?</li>
+                <li class="is-new">Ngày 5/8/1965, Chủ tịch Hồ Chí Minh đã làm gì đối với Hải quân Nhân dân Việt Nam?</li>
+                <li class="is-new">Cảng Gianh đảm nhiệm hai vai trò quan trọng nào trong kháng chiến chống Mỹ?</li>
+                <li class="is-new">Di tích Bến phà Gianh được công nhận ở cấp nào và thuộc hệ thống di tích nào?</li>
               </ol>
             </div>
           </div>
@@ -1834,6 +1916,13 @@ dialog#lightbox .dialog-close {
                 <li>Vì sao con đường vượt Trường Sơn qua Hang Tám Cô được đặt tên là “Đường 20 Quyết Thắng”?</li>
                 <li>Kết quả công tác quy tập hài cốt và giám định ADN các liệt sĩ Hang Tám Cô vào mùa thu năm 2025 diễn ra như thế nào?</li>
                 <li>Bài học về tinh thần cống hiến và giá trị của hòa bình qua sự hy sinh của các anh hùng liệt sĩ tại Hang Tám Cô là gì?</li>
+              
+                <li class="is-new">Đường 20 Quyết Thắng dài bao nhiêu km? Khởi công và thông xe vào những ngày nào của năm 1966?</li>
+                <li class="is-new">Hang Tám Cô nằm ở vị trí nào trên Đường 20 Quyết Thắng và thuộc vùng lõi của vườn quốc gia nào?</li>
+                <li class="is-new">13 liệt sĩ hy sinh tại Hang Tám Cô gồm những lực lượng nào? Mỗi lực lượng có bao nhiêu người?</li>
+                <li class="is-new">Đồng đội đã tìm cách cứu hộ các chiến sĩ trong hang bằng những cách nào? Vì sao cuối cùng không thể cứu được?</li>
+                <li class="is-new">Đội quy tập nào đã tìm kiếm, giám định ADN hài cốt các liệt sĩ vào tháng 10/2025? Lễ truy điệu và an táng diễn ra ngày nào?</li>
+                <li class="is-new">Năm 2009, tập thể liệt sĩ Hang Tám Cô được phong tặng danh hiệu gì? Chân lý nào được nhắc đến như lời chứng của di tích?</li>
               </ol>
             </div>
           </div>
@@ -1901,6 +1990,13 @@ dialog#lightbox .dialog-close {
                 <li>Nêu phương châm hoạt động kỷ luật nghiêm ngặt của Bộ đội Trường Sơn trong những ngày đầu mở đường tại mốc Khe Hó (Quảng Trị).</li>
                 <li>Trình bày quy mô phát triển của hệ thống Đường Trường Sơn về chiều dài đường ô tô, đường ống xăng dầu và đường ngụy trang kín.</li>
                 <li>Ý nghĩa lịch sử của tuyến đường chiến lược Trường Sơn đối với thắng lợi hoàn toàn của Chiến dịch Hồ Chí Minh mùa Xuân năm 1975 là gì?</li>
+              
+                <li class="is-new">Ai là người chỉ huy Đoàn 559 khi mới thành lập và nhiệm vụ của đoàn là gì?</li>
+                <li class="is-new">Hội nghị Trung ương Đảng lần thứ 15 (tháng 1/1959) đã xác định nhiệm vụ gì cho cách mạng miền Nam?</li>
+                <li class="is-new">Điểm xuất phát của tuyến đường đầu tiên ở Quảng Trị có tên là gì? Chuyến hàng đầu tiên được bàn giao cho Liên khu nào, vào ngày nào?</li>
+                <li class="is-new">Mệnh lệnh nào của Đại tướng Võ Nguyên Giáp được truyền đi mùa Xuân 1975? Mệnh lệnh ấy đến các quân đoàn bằng cách nào?</li>
+                <li class="is-new">Nghĩa trang Liệt sĩ Quốc gia Trường Sơn nằm ở đâu và là nơi an nghỉ của bao nhiêu liệt sĩ?</li>
+                <li class="is-new">Di tích Đường Trường Sơn được xếp hạng di tích quốc gia đặc biệt theo quyết định nào, vào ngày nào?</li>
               </ol>
             </div>
           </div>
@@ -1941,6 +2037,13 @@ dialog#lightbox .dialog-close {
                 <li>Cuộc chiến đấu bảo vệ Thành cổ Quảng Trị diễn ra trong bao nhiêu ngày đêm? Nêu mốc thời gian bắt đầu và kết thúc trận chiến lịch sử này.</li>
                 <li>Phân tích ý nghĩa chiến lược của Cuộc chiến 81 ngày đêm năm 1972 đối với tiến trình đàm phán và ký kết Hiệp định Paris năm 1973.</li>
                 <li>Đài tưởng niệm trung tâm Thành cổ Quảng Trị mang nét kiến trúc tâm linh đặc sắc nào và biểu tượng cho điều gì?</li>
+              
+                <li class="is-new">Tường Thành cổ Quảng Trị có chu vi, chiều cao bao nhiêu? Thành có mấy cổng chính và tên là gì?</li>
+                <li class="is-new">Trong 81 ngày đêm, quân đội Mỹ đã trút xuống vùng đất chưa đầy 3 km² bao nhiêu tấn bom đạn? Con số này tương đương gì?</li>
+                <li class="is-new">Cuộc chiến đấu 81 ngày đêm diễn ra giữa những lực lượng nào và nằm trong chiến dịch nào của năm 1972?</li>
+                <li class="is-new">Các chiến sĩ bảo vệ Thành cổ có tuổi đời ra sao? Vì sao nhiều người lính hy sinh mà không để lại tên tuổi?</li>
+                <li class="is-new">Vào dịp nào hằng năm người dân tụ về Thành cổ dâng hương, thắp nến và thả hoa đăng? Hoa đăng được thả trên dòng sông nào?</li>
+                <li class="is-new">Câu khẩu hiệu “Thà hy sinh chứ không chịu mất thành” thể hiện ý chí gì? Di tích được xếp hạng theo quyết định nào?</li>
               </ol>
             </div>
           </div>
@@ -1982,6 +2085,13 @@ dialog#lightbox .dialog-close {
                 <li>Mô tả cuộc chiến màu cờ và cuộc chiến âm thanh diễn ra trên đôi bờ sông Bến Hải trong thời kỳ đất nước bị chia cắt.</li>
                 <li>Cụm tượng đài “Khát vọng thống nhất” ở bờ Nam sông Bến Hải mang hình tượng kiến trúc gì và thể hiện ý nghĩa tư tưởng nào?</li>
                 <li>Ý nghĩa của Lễ hội Thống nhất non sông được tổ chức hằng năm tại Khu di tích Đôi bờ Hiền Lương – Bến Hải là gì?</li>
+              
+                <li class="is-new">Hiệp định Giơ-ne-vơ được ký vào ngày nào? Sau hiệp định, nước Việt Nam bị chia cắt tạm thời như thế nào?</li>
+                <li class="is-new">Vĩ tuyến 17 trở thành ranh giới chia cắt hai miền trong bao nhiêu năm? Vì sao cuộc tổng tuyển cử năm 1956 không diễn ra?</li>
+                <li class="is-new">Cột cờ Hiền Lương được nâng cao từ bao nhiêu mét lên bao nhiêu mét? Lá cờ đỏ sao vàng có diện tích bao nhiêu?</li>
+                <li class="is-new">Giàn loa phóng thanh ở bờ Bắc gồm bao nhiêu chiếc và được dùng để làm gì?</li>
+                <li class="is-new">Vì sao chiếc cầu sắt Hiền Lương được xem là “nhân chứng lịch sử” của đất nước thời chia cắt?</li>
+                <li class="is-new">Khu di tích Đôi bờ Hiền Lương – Bến Hải nằm ở xã nào? Di tích được xếp hạng theo quyết định nào?</li>
               </ol>
             </div>
           </div>
@@ -2023,6 +2133,13 @@ dialog#lightbox .dialog-close {
                 <li>Nêu đặc điểm cấu trúc 3 tầng của Địa đạo Vịnh Mốc và cho biết độ sâu cùng chức năng của từng tầng.</li>
                 <li>Sự kiện 17 em bé chào đời an toàn trong lòng địa đạo Vịnh Mốc phản ánh giá trị nhân văn và ý nghĩa lịch sử gì?</li>
                 <li>Tại sao nói Địa đạo Vịnh Mốc là một kỳ tích kiến trúc quân – dân sự độc đáo trong lịch sử chiến tranh bảo vệ Tổ quốc?</li>
+              
+                <li class="is-new">Bình quân mỗi người dân Vĩnh Linh phải hứng chịu bao nhiêu bom đạn? Khẩu hiệu nào được đề ra để bám đất giữ làng?</li>
+                <li class="is-new">Địa đạo Vịnh Mốc được bắt đầu đào và hoàn thành khi nào? Ai là người chỉ huy việc đào hầm?</li>
+                <li class="is-new">Việc đào địa đạo tốn bao nhiêu ngày công, bằng công cụ gì và đào qua loại đất đá nào? Đường hầm trục chính dài bao nhiêu mét?</li>
+                <li class="is-new">Địa đạo Vịnh Mốc đã che chở cho bao nhiêu cư dân trong gần 2.000 ngày đêm? Kết quả về thương vong là gì?</li>
+                <li class="is-new">Tầng thứ ba của địa đạo có chức năng gì và hỗ trợ cho hòn đảo nào?</li>
+                <li class="is-new">Di tích được xếp hạng quốc gia đặc biệt theo quyết định nào, vào ngày nào? Vì sao được đánh giá là công trình quân – dân sự độc đáo duy nhất trên thế giới?</li>
               </ol>
             </div>
           </div>
@@ -2854,6 +2971,8 @@ if (document.readyState === "loading") {
   bootMaps();
 }
 
+
+/* Khắc phục ảnh lỗi tải (đường dẫn sai / file://) */
 (function fixImages() {
   const imgs = document.querySelectorAll("img[src]");
   imgs.forEach((img) => {
@@ -2876,6 +2995,12 @@ if (document.readyState === "loading") {
   });
 })();
 
+  
+(function(){document.querySelectorAll(".quiz").forEach(function(q){var items=[].slice.call(q.querySelectorAll("li")),out=document.createElement("span");out.className="quiz-count";q.querySelector("h4").appendChild(out);
+function upd(){out.textContent=q.querySelectorAll("li.is-done").length+"/"+items.length+" đã ôn"}
+items.forEach(function(li){li.tabIndex=0;li.setAttribute("role","checkbox");li.setAttribute("aria-checked","false");
+function t(){var d=li.classList.toggle("is-done");li.setAttribute("aria-checked",String(d));upd()}
+li.addEventListener("click",t);li.addEventListener("keydown",function(e){if(e.key===" "||e.key==="Enter"){e.preventDefault();t()}})});upd()})})();
   </script>
 </body>
 </html>
